@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="meta.title">Escuelas Deportivas Municipales · San Miguel de Salinas 2026/2027</title>
+<meta name="description" data-i18n-attr="content" data-i18n="meta.description" content="Escuelas Deportivas Municipales de San Miguel de Salinas, temporada 2026/2027. Tenis, pádel, atletismo, patinaje y Aula de Arte y Danza. Inscripciones, precios y calendario.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="renewal-banner" id="renewal-banner" data-deadline="2027-01-15T23:59:59+01:00" role="region" aria-label="Aviso de renovación del segundo pago">
+  <div class="renewal-banner-inner">
+    <span class="rb-icon" aria-hidden="true">!</span>
+    <p class="rb-text ban-open" data-i18n="ban.msg"><strong>Renovación del 2º pago:</strong> confirma tu plaza <strong>hasta el 15 de enero de 2027</strong>. Si no se confirma, se entenderá que el alumno/a no va a asistir y la plaza quedará libre.</p>
+    <p class="rb-text ban-closed" hidden data-i18n="ban.closed_msg"><strong>El plazo de renovación ha finalizado.</strong> Las plazas no confirmadas han quedado libres. Para cualquier consulta, contacta con el Área de Deportes.</p>
+    <span class="rb-count ban-open" data-countdown></span>
+    <a class="rb-cta ban-open" href="renovacion.html" data-i18n="ban.cta">Renovar plaza</a>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand-logos">
+      <img src="assets/logo-ayuntamiento.png" alt="Ayuntamiento de San Miguel de Salinas">
+      <div class="divider"></div>
+      <img src="assets/logo-deportes.png" alt="Concejalía de Deportes de San Miguel de Salinas">
+    </div>
+    <nav class="main-nav">
+      <a href="#escuelas" data-i18n="nav.escuelas">Escuelas</a>
+      <a href="#danza" data-i18n="nav.danza">Arte y Danza</a>
+      <a href="#renovacion" data-i18n="nav.renovacion">Renovación</a>
+      <a href="#inscripciones" data-i18n="nav.inscripciones">Inscripciones</a>
+      <a href="#precios" data-i18n="nav.precios">Precios</a>
+      <a href="#calendario" data-i18n="nav.calendario">Calendario</a>
+      <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Seleccionar idioma / Select language">
+      <button type="button" class="lang-btn" data-lang="es">ES</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+    <a class="header-cta" href="renovacion.html" data-i18n="header.cta_ren">Renovar plaza</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="inicio">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" data-i18n="hero.eyebrow">Concejalía de Deportes · Ayuntamiento de San Miguel de Salinas</p>
+        <span class="season-tag" data-i18n="hero.season">Temporada 2026/2027</span>
+        <h1 data-i18n="hero.h1">Escuelas Deportivas Municipales</h1>
+        <p class="lede" data-i18n="hero.lede">Tenis, pádel, atletismo, patinaje y Aula de Arte y Danza. Anímate a apuntar a tus hijos e hijas a una temporada completa para aprender, moverse, hacer amigos y disfrutar del deporte y el arte en San Miguel de Salinas.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#inscripciones" data-i18n="hero.cta1">Cómo inscribirse</a>
+          <a class="btn btn-ghost" href="#escuelas" data-i18n="hero.cta2">Ver actividades</a>
+        </div>
+      </div>
+      <div class="ticket">
+        <p class="ticket-title" data-i18n="hero.ticket.title">Fechas clave de inscripción</p>
+        <div class="ticket-row">
+          <span class="ticket-label" data-i18n="hero.ticket.r1k">Ya inscritos 25/26</span>
+          <span class="ticket-value" data-i18n="hero.ticket.r1v">Desde el 11 de agosto</span>
+        </div>
+        <div class="ticket-row">
+          <span class="ticket-label" data-i18n="hero.ticket.r2k">Nuevas inscripciones</span>
+          <span class="ticket-value" data-i18n="hero.ticket.r2v">Desde el 14 de agosto</span>
+        </div>
+        <div class="ticket-row">
+          <span class="ticket-label" data-i18n="hero.ticket.r3k">Horario presencial</span>
+          <span class="ticket-value" data-i18n="hero.ticket.r3v">8:30 a 14:30 h</span>
+        </div>
+        <div class="ticket-row">
+          <span class="ticket-label" data-i18n="hero.ticket.r4k">Inicio de actividad</span>
+          <span class="ticket-value" data-i18n="hero.ticket.r4v">9 de septiembre</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= RENOVACIÓN 2º PAGO ================= -->
+  <section id="renovacion" class="renovacion">
+    <div class="wrap">
+      <div class="renovacion-grid">
+
+        <div class="renovacion-main">
+          <p class="eyebrow" data-i18n="ren.eyebrow">Segundo pago · Renovación</p>
+          <h2 data-i18n="ren.h2">Renueva la plaza de tu hijo o hija</h2>
+          <p class="lead" data-i18n="ren.lead">Si solo abonaste el primer pago, para continuar en la escuela deportiva municipal durante el resto de la temporada debes realizar el segundo pago y confirmar tu plaza subiendo el justificante en esta web.</p>
+
+          <div class="deadline-callout" role="note">
+            <span class="dc-kicker" data-i18n="ren.alert.kicker">Fecha límite</span>
+            <span class="dc-date" data-i18n="ren.alert.date">15 de enero de 2027</span>
+            <p data-i18n="ren.alert.text">Si no se confirma la plaza antes de esta fecha, se entenderá que el alumno/a no va a asistir y la plaza quedará libre.</p>
+          </div>
+
+          <h3 class="mini-h" data-i18n="ren.steps.h3">Cómo confirmar tu plaza</h3>
+          <ol class="steps">
+            <li><span data-i18n="ren.step1">Ingresa o transfiere el importe en una de las cuentas, con el concepto indicado.</span></li>
+            <li><span data-i18n="ren.step2">Rellena el formulario de renovación y sube el justificante del pago.</span></li>
+            <li><span data-i18n="ren.step3">Guarda la referencia que aparece al terminar: es el comprobante de tu envío.</span></li>
+          </ol>
+
+          <a class="btn btn-primary btn-lg" href="renovacion.html" data-i18n="ren.cta">Renovar plaza y subir justificante</a>
+        </div>
+
+        <div class="renovacion-pay">
+          <div class="pay-card">
+            <h3 data-i18n="ren.amounts.h3">Importe del segundo pago</h3>
+            <div class="amount-rows">
+              <div class="amount-row">
+                <span class="ar-name" data-i18n="ren.amounts.sports">Tenis · Pádel · Atletismo · Patinaje</span>
+                <span class="ar-prices">
+                  <span><b>45&nbsp;€</b> <em data-i18n="ren.tarifa.general">Tarifa general</em></span>
+                  <span><b>38,25&nbsp;€</b> <em data-i18n="ren.tarifa.bonificada">Tarifa bonificada (−15 %)</em></span>
+                </span>
+              </div>
+              <div class="amount-row">
+                <span class="ar-name" data-i18n="ren.amounts.danza">Aula de Arte y Danza</span>
+                <span class="ar-prices">
+                  <span><b>90&nbsp;€</b> <em data-i18n="ren.tarifa.general">Tarifa general</em></span>
+                  <span><b>76,50&nbsp;€</b> <em data-i18n="ren.tarifa.bonificada">Tarifa bonificada (−15 %)</em></span>
+                </span>
+              </div>
+            </div>
+            <p class="pay-note" data-i18n="ren.amounts.note">La tarifa bonificada es para quienes ya se acogieron a ella en el primer pago (familia numerosa o desempleo de larga duración).</p>
+          </div>
+
+          <div class="pay-card">
+            <h3 data-i18n="ren.bank.h3">Dónde hacer el ingreso o transferencia</h3>
+            <div class="pay-holder">
+              <span class="k" data-i18n="ren.bank.holder.k">Titular de la cuenta</span>
+              <strong>AYUNTAMIENTO DE SAN MIGUEL DE SALINAS</strong>
+            </div>
+            <ul class="iban-list">
+              <li><span class="bank">Caixabank</span><code>ES65 2100 8231 4913 0015 3114</code><button type="button" class="copy-btn" data-copy="ES65 2100 8231 4913 0015 3114" data-i18n="ren.bank.copy">Copiar</button></li>
+              <li><span class="bank">Cajamar</span><code>ES66 3058 2589 5227 3200 0011</code><button type="button" class="copy-btn" data-copy="ES66 3058 2589 5227 3200 0011" data-i18n="ren.bank.copy">Copiar</button></li>
+              <li><span class="bank">Caja Rural Central</span><code>ES17 3005 0066 5325 5626 7728</code><button type="button" class="copy-btn" data-copy="ES17 3005 0066 5325 5626 7728" data-i18n="ren.bank.copy">Copiar</button></li>
+            </ul>
+
+            <div class="concept-box">
+              <h4 data-i18n="ren.concept.h4">Concepto del pago (obligatorio)</h4>
+              <p data-i18n="ren.concept.p">Escribe «2º PAGO EDM» seguido de tu disciplina deportiva:</p>
+              <ul class="concept-list">
+                <li><code>2º PAGO EDM TENIS</code><button type="button" class="copy-btn" data-copy="2º PAGO EDM TENIS" data-i18n="ren.bank.copy">Copiar</button></li>
+                <li><code>2º PAGO EDM PADEL</code><button type="button" class="copy-btn" data-copy="2º PAGO EDM PADEL" data-i18n="ren.bank.copy">Copiar</button></li>
+                <li><code>2º PAGO EDM ATLETISMO</code><button type="button" class="copy-btn" data-copy="2º PAGO EDM ATLETISMO" data-i18n="ren.bank.copy">Copiar</button></li>
+                <li><code>2º PAGO EDM PATINAJE</code><button type="button" class="copy-btn" data-copy="2º PAGO EDM PATINAJE" data-i18n="ren.bank.copy">Copiar</button></li>
+                <li><code>2º PAGO EDM ARTE Y DANZA</code><button type="button" class="copy-btn" data-copy="2º PAGO EDM ARTE Y DANZA" data-i18n="ren.bank.copy">Copiar</button></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OBJETIVO ================= -->
+  <section class="objetivo">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow" data-i18n="objetivo.eyebrow">Objetivo general</p>
+        <h2 style="font-size:1.6rem;" data-i18n="objetivo.h2">Qué buscamos esta temporada</h2>
+      </div>
+      <div>
+        <p class="big-quote" data-i18n="objetivo.quote">Promover la práctica deportiva y artística entre niños, niñas y jóvenes del municipio, favoreciendo hábitos saludables, aprendizaje progresivo, convivencia, esfuerzo, respeto, inclusión y disfrute.</p>
+        <div class="value-chips">
+          <span data-i18n="objetivo.chip1">Hábitos saludables</span>
+          <span data-i18n="objetivo.chip2">Aprendizaje progresivo</span>
+          <span data-i18n="objetivo.chip3">Convivencia</span>
+          <span data-i18n="objetivo.chip4">Esfuerzo</span>
+          <span data-i18n="objetivo.chip5">Respeto</span>
+          <span data-i18n="objetivo.chip6">Inclusión</span>
+          <span data-i18n="objetivo.chip7">Disfrute</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ESCUELAS DEPORTIVAS ================= -->
+  <section id="escuelas">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="escuelas.eyebrow">Escuelas Deportivas Municipales</p>
+        <h2 data-i18n="escuelas.h2">Deportes y actividades</h2>
+        <p data-i18n="escuelas.p">Cuatro escuelas deportivas para niños, niñas y jóvenes del municipio. Plazas limitadas, con preferencia para los niños y niñas empadronados/as en San Miguel de Salinas.</p>
+      </div>
+
+      <div class="deportes-grid">
+
+        <!-- TENIS -->
+        <article class="ficha" style="--accent:var(--tenis)">
+          <p class="ficha-eyebrow" data-i18n="common.escuela_deportiva">Escuela deportiva</p>
+          <h3 data-i18n="tenis.name">Tenis</h3>
+          <div class="meta-row">
+            <div class="meta-item"><span class="meta-k" data-i18n="common.edad">Edad</span><span class="meta-v" data-i18n="shared.age_5_15">De 5 a 15 años</span></div>
+            <div class="meta-item"><span class="meta-k" data-i18n="common.anio_nacimiento">Año de nacimiento</span><span class="meta-v" data-i18n="shared.year_2011_2021">2011 a 2021</span></div>
+          </div>
+          <p class="desc" data-i18n="tenis.desc">Iniciar y perfeccionar los golpes básicos, mejorar coordinación, desplazamientos, control de pelota, normas de juego, concentración, autonomía y respeto al rival.</p>
+          <ul class="schedule-list">
+            <li><span data-i18n="day.lm">Lunes y miércoles</span><b>18:00 – 19:00 h</b></li>
+            <li><span data-i18n="day.mj">Martes y jueves</span><b>17:00 – 18:00 h</b></li>
+          </ul>
+          <p class="install"><b data-i18n="common.instalacion">Instalación:</b>&nbsp;<span data-i18n="tenis.install">Pistas de Tenis Municipales, C. Mar Mediterráneo B.C.B</span></p>
+        </article>
+
+        <!-- PADEL -->
+        <article class="ficha" style="--accent:var(--padel)">
+          <p class="ficha-eyebrow" data-i18n="common.escuela_deportiva">Escuela deportiva</p>
+          <h3 data-i18n="padel.name">Pádel</h3>
+          <div class="meta-row">
+            <div class="meta-item"><span class="meta-k" data-i18n="common.edad">Edad</span><span class="meta-v" data-i18n="shared.age_5_15">De 5 a 15 años</span></div>
+            <div class="meta-item"><span class="meta-k" data-i18n="common.anio_nacimiento">Año de nacimiento</span><span class="meta-v" data-i18n="shared.year_2011_2021">2011 a 2021</span></div>
+          </div>
+          <p class="desc" data-i18n="padel.desc">Aprender fundamentos técnicos y tácticos, mejorar golpeo, colocación, juego en pareja, comunicación, cooperación, toma de decisiones y hábitos deportivos saludables.</p>
+          <ul class="schedule-list">
+            <li><span data-i18n="day.lm">Lunes y miércoles</span><b>16:00 – 17:00 h</b></li>
+            <li><span data-i18n="day.lm">Lunes y miércoles</span><b>17:00 – 18:00 h</b></li>
+            <li><span data-i18n="day.lm">Lunes y miércoles</span><b>19:00 – 20:00 h</b></li>
+            <li><span data-i18n="day.mj">Martes y jueves</span><b>18:00 – 19:00 h</b></li>
+          </ul>
+          <p class="install"><b data-i18n="common.instalacion">Instalación:</b>&nbsp;<span data-i18n="padel.install">Pistas de Pádel Municipales, C. Mar Mediterráneo B.C.B</span></p>
+        </article>
+
+        <!-- ATLETISMO -->
+        <article class="ficha" style="--accent:var(--atletismo)">
+          <p class="ficha-eyebrow" data-i18n="common.escuela_deportiva">Escuela deportiva</p>
+          <h3 data-i18n="atletismo.name">Atletismo</h3>
+          <div class="meta-row">
+            <div class="meta-item"><span class="meta-k" data-i18n="common.edad">Edad</span><span class="meta-v" data-i18n="shared.age_5_12">De 5 a 12 años</span></div>
+            <div class="meta-item"><span class="meta-k" data-i18n="common.anio_nacimiento">Año de nacimiento</span><span class="meta-v" data-i18n="shared.year_2014_2021">2014 a 2021</span></div>
+          </div>
+          <p class="desc" data-i18n="atletismo.desc">Desarrollar habilidades motrices básicas: carrera, salto, lanzamiento, velocidad, resistencia, coordinación, agilidad, superación personal y trabajo en grupo.</p>
+          <ul class="schedule-list">
+            <li><span data-i18n="day.mj">Martes y jueves</span><b>17:00 – 18:00 h</b></li>
+            <li><span data-i18n="day.mj">Martes y jueves</span><b>18:00 – 19:00 h</b></li>
+          </ul>
+          <p class="install"><b data-i18n="common.instalacion">Instalación:</b>&nbsp;<span data-i18n="atletismo.install">Pista de Atletismo Municipal, Carrer Maisa Lloret, 1</span></p>
+        </article>
+
+        <!-- PATINAJE -->
+        <article class="ficha" style="--accent:var(--patinaje)">
+          <p class="ficha-eyebrow" data-i18n="common.escuela_deportiva">Escuela deportiva</p>
+          <h3 data-i18n="patinaje.name">Patinaje</h3>
+          <div class="meta-row">
+            <div class="meta-item"><span class="meta-k" data-i18n="common.edad">Edad</span><span class="meta-v" data-i18n="shared.age_5_12">De 5 a 12 años</span></div>
+            <div class="meta-item"><span class="meta-k" data-i18n="common.anio_nacimiento">Año de nacimiento</span><span class="meta-v" data-i18n="shared.year_2014_2021">2014 a 2021</span></div>
+          </div>
+          <p class="desc" data-i18n="patinaje.desc">Mejorar equilibrio, coordinación, desplazamientos, frenada, giros, seguridad sobre patines, confianza, autonomía y hábitos de protección.</p>
+          <ul class="schedule-list">
+            <li><span data-i18n="day.sab">Sábados</span><b>10:00 – 11:30 h</b></li>
+            <li><span data-i18n="day.sab">Sábados</span><b>11:30 – 13:00 h</b></li>
+          </ul>
+          <p class="install"><b data-i18n="common.instalacion">Instalación:</b>&nbsp;<span data-i18n="patinaje.install">IES Los Alcores, C. San Rafael, 17</span></p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AULA DE ARTE Y DANZA ================= -->
+  <section id="danza" class="aula-arte">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="danza.eyebrow">Aula de Arte y Danza</p>
+        <h2 data-i18n="danza.h2">Danza, ritmo y expresión</h2>
+        <p data-i18n="danza.p">Actividad orientada al desarrollo artístico, expresivo y corporal del alumnado mediante la danza, el ritmo, la creatividad y el trabajo escénico. Favorece la expresión corporal, coordinación, musicalidad, creatividad, memoria coreográfica, autoestima, trabajo en equipo y participación en actuaciones municipales.</p>
+      </div>
+
+      <div class="danza-grid">
+        <div class="danza-card">
+          <h4 data-i18n="danza.kids.name">Danza Kids</h4>
+          <p class="age" data-i18n="danza.kids.age">De 3 a 6 años · nacidos entre 2020 y 2023</p>
+          <p class="sched" data-i18n="danza.kids.sched">Martes y jueves · 17:30 – 18:30 h</p>
+          <p data-i18n="danza.kids.desc">Iniciación al movimiento, ritmo, expresión corporal, coordinación básica, creatividad, juegos musicales y socialización.</p>
+        </div>
+        <div class="danza-card">
+          <h4 data-i18n="danza.junior.name">Danza Junior</h4>
+          <p class="age" data-i18n="danza.junior.age">De 7 a 9 años · nacidos entre 2017 y 2019</p>
+          <p class="sched" data-i18n="danza.junior.sched">Martes y jueves · 18:30 – 20:00 h</p>
+          <p data-i18n="danza.junior.desc">Mejora de técnica básica, coordinación, ritmo, memoria coreográfica, expresión artística, trabajo grupal y confianza escénica.</p>
+        </div>
+        <div class="danza-card">
+          <h4 data-i18n="danza.teens.name">Danza Teens</h4>
+          <p class="age" data-i18n="danza.teens.age">A partir de 10 años · nacidos en 2016 o antes</p>
+          <p class="sched" data-i18n="danza.teens.sched">Lunes y miércoles · 18:00 – 19:30 h</p>
+          <p data-i18n="danza.teens.desc">Perfeccionamiento de técnica, expresión corporal, interpretación musical, coreografías, presencia escénica, creatividad y trabajo colectivo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INSCRIPCIONES ================= -->
+  <section id="inscripciones">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="inscripciones.eyebrow">Cómo apuntarse</p>
+        <h2 data-i18n="inscripciones.h2">Inscripciones</h2>
+        <p data-i18n="inscripciones.p">La inscripción deberá ir acompañada del primer pago obligatorio. Tendrán preferencia los niños y niñas empadronados/as en San Miguel de Salinas.</p>
+      </div>
+
+      <div class="inscripciones-grid">
+        <div>
+          <ul class="info-list">
+            <li>
+              <span class="k" data-i18n="inscripciones.k_inicio">Inicio</span>
+              <span class="v" data-i18n="inscripciones.v_inicio">Martes 11 de agosto para los ya inscritos/as en la temporada 2025/2026, y a partir del 14 de agosto para los nuevos inscritos/as.</span>
+            </li>
+            <li>
+              <span class="k" data-i18n="inscripciones.k_presencial">Presencial</span>
+              <span class="v" data-i18n="inscripciones.v_presencial">Ayuntamiento de San Miguel de Salinas, de 8:30 h a 14:30 h.</span>
+            </li>
+            <li>
+              <span class="k" data-i18n="inscripciones.k_online">Online</span>
+              <span class="v" data-i18n="inscripciones.v_online">Descarga y rellena el <a href="https://www.sanmigueldesalinas.es/escuelas-deportivas-municipales-de-san-miguel-de-salinas-%c2%b7-temporada-2026-2027/" target="_blank" rel="noopener">formulario de inscripción</a> y envíalo junto con el justificante de pago por WhatsApp al 673 501 180 o por correo a <a href="mailto:deportes@sanmigueldesalinas.es">deportes@sanmigueldesalinas.es</a>.</span>
+            </li>
+            <li>
+              <span class="k" data-i18n="inscripciones.k_contacto">Contacto</span>
+              <span class="v" data-i18n="inscripciones.v_contacto"><a href="mailto:deportes@sanmigueldesalinas.es">deportes@sanmigueldesalinas.es</a> · 673 501 180</span>
+            </li>
+            <li>
+              <span class="k" data-i18n="inscripciones.k_pago">Pago</span>
+              <span class="v" data-i18n="inscripciones.v_pago">Presencial: pago con tarjeta bancaria en el Ayuntamiento. Online: ingreso bancario con justificante adjunto en el formulario. No se podrá inscribir ningún alumno/a sin realizar el primer pago.</span>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="eyebrow" style="margin-bottom:1.2em;" data-i18n="inscripciones.antes">Antes de empezar</p>
+          <ol class="steps">
+            <li><span data-i18n="inscripciones.step1">Elegir actividad y horario preferente.</span></li>
+            <li><span data-i18n="inscripciones.step2">Realizar la inscripción junto con el abono de la primera cuota, desde el 11 de agosto.</span></li>
+            <li><span data-i18n="inscripciones.step3">Adjuntar documentación si se solicita bonificación.</span></li>
+            <li><span data-i18n="inscripciones.step4">Esperar la confirmación de plaza y grupo.</span></li>
+            <li><span data-i18n="inscripciones.step5">Preparar el material personal.</span></li>
+            <li><span data-i18n="inscripciones.step6">Comenzar la actividad el 9 de septiembre.</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRECIOS ================= -->
+  <section id="precios">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="precios.eyebrow">Cuotas de la temporada</p>
+        <h2 data-i18n="precios.h2">Precios</h2>
+      </div>
+
+      <div class="precio-block">
+        <h3 data-i18n="precios.escuelas.h3">Escuelas Deportivas</h3>
+        <p class="sub" data-i18n="precios.escuelas.sub">Atletismo, Tenis, Pádel y Patinaje — precio por alumno/a y deporte</p>
+        <div class="price-cards">
+          <div class="price-card highlight">
+            <div class="amount">90&nbsp;€</div>
+            <div class="label" data-i18n="label.temporada_completa">Temporada completa</div>
+            <div class="sub" data-i18n="precios.escuelas.sub2">Precio por alumno/a y deporte</div>
+          </div>
+          <div class="price-card">
+            <div class="amount">45&nbsp;€</div>
+            <div class="label" data-i18n="label.primer_pago">Primer pago</div>
+            <div class="sub" data-i18n="label.en_inscripcion">En la inscripción</div>
+          </div>
+          <div class="price-card">
+            <div class="amount">45&nbsp;€</div>
+            <div class="label" data-i18n="label.segundo_pago">Segundo pago</div>
+            <div class="sub" data-i18n="label.en_enero">En enero</div>
+          </div>
+        </div>
+        <div class="bonif-note" data-i18n="precios.escuelas.bonif">
+          <b>Precio bonificado (−15 %):</b> 76,50 € temporada completa · 38,25 € en la inscripción + 38,25 € en enero. Bonificación para familias numerosas o personas paradas de larga duración acreditadas, residentes en San Miguel de Salinas.
+        </div>
+      </div>
+
+      <div class="precio-block">
+        <h3 data-i18n="precios.danza.h3">Aula de Arte y Danza</h3>
+        <p class="sub" data-i18n="precios.danza.sub">Precio por alumno/a</p>
+        <div class="price-cards">
+          <div class="price-card highlight">
+            <div class="amount">180&nbsp;€</div>
+            <div class="label" data-i18n="label.temporada_completa">Temporada completa</div>
+            <div class="sub" data-i18n="precios.danza.sub">Precio por alumno/a</div>
+          </div>
+          <div class="price-card">
+            <div class="amount">90&nbsp;€</div>
+            <div class="label" data-i18n="label.primer_pago">Primer pago</div>
+            <div class="sub" data-i18n="label.en_inscripcion">En la inscripción</div>
+          </div>
+          <div class="price-card">
+            <div class="amount">90&nbsp;€</div>
+            <div class="label" data-i18n="label.segundo_pago">Segundo pago</div>
+            <div class="sub" data-i18n="label.en_enero">En enero</div>
+          </div>
+        </div>
+        <div class="bonif-note" data-i18n="precios.danza.bonif">
+          <b>Precio bonificado (−15 %):</b> 153 € temporada completa · 76,50 € en la inscripción + 76,50 € en enero. Misma bonificación para familias numerosas o personas paradas de larga duración acreditadas, residentes en San Miguel de Salinas.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CALENDARIO ================= -->
+  <section id="calendario">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="hero.season">Temporada 2026/2027</p>
+        <h2 data-i18n="calendario.h2">Calendario</h2>
+      </div>
+
+      <ul class="calendar-timeline">
+        <li>
+          <p class="t-label" data-i18n="calendario.inicio.label">Inicio</p>
+          <h4 data-i18n="calendario.inicio.title">9 de septiembre de 2026</h4>
+          <p data-i18n="calendario.inicio.desc">Arranque de todas las actividades de la temporada.</p>
+        </li>
+        <li>
+          <p class="t-label" data-i18n="calendario.navidad.label">Vacaciones de Navidad</p>
+          <h4 data-i18n="calendario.navidad.title">Del 22 de diciembre de 2026 al 6 de enero de 2027</h4>
+          <p data-i18n="calendario.pausa.desc">Sin sesiones ordinarias durante estas fechas.</p>
+        </li>
+        <li>
+          <p class="t-label" data-i18n="calendario.renovacion.label">Renovación del 2º pago</p>
+          <h4 data-i18n="calendario.renovacion.title">Hasta el 15 de enero de 2027</h4>
+          <p data-i18n="calendario.renovacion.desc">Fecha límite para pagar y confirmar la plaza. Pasada la fecha, las plazas no confirmadas quedan libres.</p>
+        </li>
+        <li>
+          <p class="t-label" data-i18n="calendario.pascua.label">Vacaciones de Pascua</p>
+          <h4 data-i18n="calendario.pascua.title">Del 25 de marzo al 5 de abril de 2027</h4>
+          <p data-i18n="calendario.pausa.desc">Sin sesiones ordinarias durante estas fechas.</p>
+        </li>
+        <li>
+          <p class="t-label" data-i18n="calendario.fin.label">Finalización</p>
+          <h4 data-i18n="calendario.fin.title">18 de junio de 2027</h4>
+          <p data-i18n="calendario.fin.desc">Cierre de la temporada de Escuelas Deportivas y Aula de Arte y Danza.</p>
+        </li>
+      </ul>
+
+      <p class="eyebrow" data-i18n="calendario.festivos_titulo">Festivos sin actividad</p>
+      <div class="festivos-grid">
+        <div class="festivo-chip" data-i18n="calendario.festivo1">29 de septiembre</div>
+        <div class="festivo-chip" data-i18n="calendario.festivo2">9 y 10 de octubre</div>
+        <div class="festivo-chip" data-i18n="calendario.festivo3">8 de diciembre</div>
+        <div class="festivo-chip" data-i18n="calendario.festivo4">20 de febrero</div>
+        <div class="festivo-chip" data-i18n="calendario.festivo5">19 y 20 de marzo</div>
+        <div class="festivo-chip" data-i18n="calendario.festivo6">1 de mayo</div>
+      </div>
+      <p class="festivos-note" data-i18n="calendario.festivos_nota">Estos días no se realizarán sesiones ordinarias.</p>
+    </div>
+  </section>
+
+  <!-- ================= JORNADAS ================= -->
+  <section id="jornadas">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="jornadas.eyebrow">Además de las clases</p>
+        <h2 data-i18n="jornadas.h2">Jornadas y eventos especiales</h2>
+        <p data-i18n="jornadas.p">Cada disciplina tiene su propia cita especial durante la temporada, además de un gran día para disfrutar en familia.</p>
+      </div>
+
+      <div class="jornadas-grid">
+
+        <div class="jornada-card">
+          <span class="tag" data-i18n="jornadas.puertas.tag">Puertas abiertas</span>
+          <h4 data-i18n="jornadas.puertas.titulo">Invita un amigo/a</h4>
+          <ul class="dates-list">
+            <li><span data-i18n="jornadas.puertas.fecha">8, 9, 10 y 11 de septiembre</span><b data-i18n="jornadas.puertas.hora">18:00 a 20:00 h</b></li>
+          </ul>
+          <p style="margin-top:12px; font-size:.9rem;" data-i18n="jornadas.puertas.desc">Jornada de puertas abiertas y gratuitas para que los niños y niñas prueben las actividades acompañados de un amigo o amiga: la oportunidad perfecta para conocer deportes, instalaciones y monitores/as antes de inscribirse.</p>
+        </div>
+
+        <div class="jornada-card">
+          <span class="tag" style="background:var(--danza)" data-i18n="nav.danza2">Danza</span>
+          <h4 data-i18n="jornadas.danza.titulo">Actuaciones de la Escuela de Danza</h4>
+          <ul class="dates-list">
+            <li><span data-i18n="jornadas.danza.navidad_k">Navidad</span><b data-i18n="jornadas.danza.navidad_v">Exhibición Feria de Navidad</b></li>
+            <li><span data-i18n="jornadas.danza.carnaval_k">Carnaval</span><b data-i18n="jornadas.danza.carnaval_v">Actuación de Carnaval</b></li>
+            <li><span data-i18n="jornadas.danza.fin_k">Fin de curso</span><b data-i18n="jornadas.danza.fin_v">Actuación de cierre de escuela</b></li>
+          </ul>
+          <p style="margin-top:12px; font-size:.86rem;" data-i18n="jornadas.danza.nota">Las fechas y horarios concretos se comunicarán a las familias con antelación.</p>
+        </div>
+
+        <div class="jornada-card">
+          <span class="tag" style="background:var(--padel)" data-i18n="padel.name">Pádel</span>
+          <h4 data-i18n="jornadas.padel.titulo">Torneo Navideño</h4>
+          <ul class="dates-list">
+            <li><span data-i18n="common.cuando">Cuándo</span><b data-i18n="jornadas.padel.cuando">Diciembre / Enero</b></li>
+          </ul>
+          <p style="margin-top:12px; font-size:.9rem;" data-i18n="jornadas.padel.desc">Torneo especial de Navidad abierto al alumnado de la escuela de pádel, fuera de la programación ordinaria.</p>
+        </div>
+
+        <div class="jornada-card">
+          <span class="tag" style="background:var(--tenis)" data-i18n="tenis.name">Tenis</span>
+          <h4 data-i18n="jornadas.tenis.titulo">Torneo de Pascua</h4>
+          <ul class="dates-list">
+            <li><span data-i18n="common.cuando">Cuándo</span><b data-i18n="jornadas.tenis.cuando">Marzo / Abril</b></li>
+          </ul>
+          <p style="margin-top:12px; font-size:.9rem;" data-i18n="jornadas.tenis.desc">Torneo especial de Pascua para poner en práctica lo aprendido durante la temporada.</p>
+        </div>
+
+        <div class="jornada-card">
+          <span class="tag" style="background:var(--atletismo)" data-i18n="atletismo.name">Atletismo</span>
+          <h4 data-i18n="jornadas.atletismo.titulo">Carreras populares</h4>
+          <ul class="dates-list">
+            <li><span data-i18n="common.cuando">Cuándo</span><b data-i18n="jornadas.atletismo.cuando">Según calendario de carreras</b></li>
+          </ul>
+          <p style="margin-top:12px; font-size:.9rem;" data-i18n="jornadas.atletismo.desc">Participación en carreras populares organizadas en municipios cercanos, como experiencia de competición fuera de la pista.</p>
+        </div>
+
+        <div class="jornada-card">
+          <span class="tag" style="background:var(--patinaje)" data-i18n="patinaje.name">Patinaje</span>
+          <h4 data-i18n="jornadas.patinaje.titulo">Competición de destrezas</h4>
+          <ul class="dates-list">
+            <li><span data-i18n="common.cuando">Cuándo</span><b data-i18n="jornadas.patinaje.cuando">Mayo</b></li>
+          </ul>
+          <p style="margin-top:12px; font-size:.9rem;" data-i18n="jornadas.patinaje.desc">Competición de habilidades y destrezas sobre patines para todos los grupos de la escuela.</p>
+        </div>
+
+        <div class="jornada-card" style="border-color:var(--red); border-width:1.5px;">
+          <span class="tag" style="background:var(--red)" data-i18n="jornadas.familia.tag">Todas las escuelas</span>
+          <h4 data-i18n="jornadas.familia.titulo">Día de la Familia</h4>
+          <p style="font-size:.9rem;" data-i18n="jornadas.familia.desc">Una gymkhana multideportiva abierta a todas las disciplinas en la que niños, niñas y sus familias podrán participar juntos: la gran jornada de convivencia de la temporada.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CAMISETA / MATERIAL / NORMAS ================= -->
+  <section id="mas-info">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="extra.eyebrow">Buen saber</p>
+        <h2 data-i18n="extra.h2">Antes de la primera clase</h2>
+      </div>
+
+      <div class="extra-grid">
+        <div class="extra-card">
+          <h4 data-i18n="extra.camiseta.h4">Camiseta municipal</h4>
+          <p data-i18n="extra.camiseta.p">Con la inscripción, cada alumno/a recibirá una camiseta de las Escuelas Deportivas Municipales. Se entregará durante el <b>primer mes</b> de cada actividad.</p>
+        </div>
+        <div class="extra-card">
+          <h4 data-i18n="extra.material.h4">Material necesario</h4>
+          <p data-i18n="extra.material.p">El equipamiento personal corre a cargo de las familias.</p>
+          <div class="material-cols">
+            <div>
+              <span class="sport-label" data-i18n="extra.material.todas_label">Todas las actividades</span>
+              <ul>
+                <li data-i18n="extra.material.li1">Ropa deportiva</li>
+                <li data-i18n="extra.material.li2">Calzado adecuado</li>
+                <li data-i18n="extra.material.li3">Protección solar y/o gorra</li>
+                <li data-i18n="extra.material.li4">Botella de agua</li>
+              </ul>
+            </div>
+            <div>
+              <span class="sport-label" data-i18n="extra.material.especifico_label">Específico por deporte</span>
+              <ul>
+                <li data-i18n="extra.material.patinaje"><b>Patinaje:</b> patines, casco y protecciones</li>
+                <li data-i18n="extra.material.tenis"><b>Tenis:</b> raqueta</li>
+                <li data-i18n="extra.material.padel"><b>Pádel:</b> pala</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="eyebrow" data-i18n="normas.titulo">Normas básicas</p>
+      <div class="normas-grid">
+        <div class="norma-item"><span class="dot"></span><span data-i18n="normas.1">Las plazas son limitadas. Tendrán preferencia los niños/as empadronados/as en San Miguel de Salinas.</span></div>
+        <div class="norma-item"><span class="dot"></span><span data-i18n="normas.2">Las tasas municipales abonadas no serán objeto de devolución en ningún caso.</span></div>
+        <div class="norma-item"><span class="dot"></span><span data-i18n="normas.3">Únicamente se procederá a la recuperación de aquellas sesiones que hayan sido canceladas por causa imputable al monitor/a. No se recuperarán las sesiones no disfrutadas por inasistencia del alumnado.</span></div>
+        <div class="norma-item"><span class="dot"></span><span data-i18n="normas.4">Los grupos se formarán por disponibilidad, edad y organización técnica.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA FINAL ================= -->
+  <section id="apuntate" style="text-align:center; background:var(--ink);">
+    <div class="wrap" style="max-width:700px;">
+      <p class="eyebrow" style="justify-content:center;" data-i18n="cta.eyebrow">Plazas limitadas</p>
+      <h2 style="color:#fff; font-size:clamp(1.9rem, 4vw, 2.6rem);" data-i18n="cta.h2">Dale a tu hijo o hija una temporada de deporte, arte y amigos</h2>
+      <p style="color:#B9C2D4; font-size:1.05rem; max-width:52ch; margin:0 auto 1.6em;" data-i18n="cta.p">Tenis, pádel, atletismo, patinaje o danza: sea cual sea su pasión, en las Escuelas Deportivas Municipales encontrará su sitio. Empieza la inscripción hoy mismo.</p>
+      <a class="btn btn-primary" href="#inscripciones" style="background:var(--red);" data-i18n="hero.cta1">Cómo inscribirse</a>
+    </div>
+  </section>
+
+  <!-- ================= CONTACTO ================= -->
+  <section id="contacto">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="contacto.eyebrow">Comunicación con familias</p>
+        <h2 data-i18n="contacto.h2">Contacto</h2>
+        <p data-i18n="contacto.p">Durante la temporada se informará sobre asignación de grupos, inicio de clases, cambios puntuales, jornadas especiales, actuaciones, recordatorios de pago e información de final de curso. Es importante indicar correctamente el teléfono y el correo electrónico en la inscripción.</p>
+      </div>
+
+      <div class="contacto-grid">
+        <div class="contact-card">
+          <h3 data-i18n="contacto.tel_titulo">Teléfonos de contacto</h3>
+          <div class="contact-line"><span class="who" data-i18n="contacto.tel1_k">Técnico deportivo municipal</span><span class="num">673 50 11 80</span></div>
+          <div class="contact-line"><span class="who" data-i18n="contacto.tel2_k">Coordinadora tenis, pádel, atletismo y patinaje</span><span class="num">658 77 23 53</span></div>
+          <div class="contact-line"><span class="who" data-i18n="contacto.tel3_k">Director Escuela de Danza</span><span class="num">600 27 00 08</span></div>
+          <div class="contact-line"><span class="who" data-i18n="contacto.tel4_k">Email</span><span class="num">deportes@sanmigueldesalinas.es</span></div>
+        </div>
+
+        <div class="contact-card" style="background:var(--paper); color:var(--ink-soft);">
+          <h3 style="color:var(--ink);" data-i18n="contacto.whatsapp_titulo">Grupos de WhatsApp</h3>
+          <p data-i18n="contacto.whatsapp_p">Únete al canal de comunidad correspondiente para recibir avisos e información durante la temporada.</p>
+          <div class="whatsapp-links">
+            <a href="https://chat.whatsapp.com/JWZlBFs4QWCCWwfL2aQx2A" target="_blank" rel="noopener" data-i18n="contacto.whatsapp_link1">Comunidad EDM — Patinaje, Tenis, Pádel y Atletismo</a>
+            <a href="https://chat.whatsapp.com/FAmvUvJqEDVFLP0ZgoPW8g" target="_blank" rel="noopener" data-i18n="contacto.whatsapp_link2">Grupo AAM — Aula de Arte y Danza</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-logos">
+        <img src="assets/logo-ayuntamiento.png" alt="Ayuntamiento de San Miguel de Salinas">
+        <img src="assets/logo-deportes.png" alt="Concejalía de Deportes">
+      </div>
+      <p class="foot-tagline" data-i18n="footer.tagline">Una temporada para aprender, disfrutar, crecer y compartir deporte, arte y valores.</p>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="footer.linea1">Concejalía de Deportes · Ayuntamiento de San Miguel de Salinas</span>
+      <span data-i18n="footer.linea2">Escuelas Deportivas Municipales · Temporada 2026/2027</span>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.ren.js"></script>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+</body>
+</html>

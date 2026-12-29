@@ -1,0 +1,11 @@
+{
+  "name": "edm-san-miguel-de-salinas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Web de las Escuelas Deportivas Municipales de San Miguel de Salinas 2026/2027",
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@netlify/blobs": "^8.2.0"
+  }
+}

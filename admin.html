@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Administración · Renovaciones EDM</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="admin-body">
+
+<header class="admin-top">
+  <div class="admin-top-inner">
+    <img src="assets/logo-ayuntamiento.png" alt="Ayuntamiento de San Miguel de Salinas">
+    <h1>Renovaciones del 2º pago<small>Escuelas Deportivas Municipales · 2026/2027 · Acceso restringido</small></h1>
+    <div class="admin-actions" id="top-actions" hidden>
+      <button type="button" class="btn btn-light btn-sm" id="btn-refresh">Actualizar</button>
+      <button type="button" class="btn btn-light btn-sm" id="btn-logout">Cerrar sesión</button>
+    </div>
+  </div>
+</header>
+
+<main class="admin-wrap">
+
+  <!-- ===== Acceso ===== -->
+  <section class="admin-login" id="login-view">
+    <h2>Acceso de la Concejalía</h2>
+    <p>Introduce la contraseña de administración para ver las renovaciones recibidas.</p>
+    <form id="login-form" autocomplete="off">
+      <div class="field">
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" autocomplete="current-password" required>
+      </div>
+      <button type="submit" class="btn btn-primary" id="btn-login" style="margin-top:6px;">Entrar</button>
+      <p class="admin-msg" id="login-msg" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- ===== Panel ===== -->
+  <section id="app-view" hidden>
+    <div class="deadline-chip" id="deadline-chip"></div>
+
+    <div class="stat-grid">
+      <div class="stat"><div class="n" id="st-total">0</div><div class="l">Renovaciones recibidas</div></div>
+      <div class="stat ok"><div class="n" id="st-ok">0</div><div class="l">Pago verificado</div></div>
+      <div class="stat warn"><div class="n" id="st-pend">0</div><div class="l">Pendientes de verificar</div></div>
+      <div class="stat"><div class="n" id="st-eur">0 €</div><div class="l">Importe declarado</div></div>
+    </div>
+    <div class="disc-strip" id="disc-strip"></div>
+
+    <div class="admin-filters">
+      <div class="f">
+        <label for="f-disc">Disciplina</label>
+        <select id="f-disc">
+          <option value="">Todas</option>
+          <option value="tenis">Tenis</option>
+          <option value="padel">Pádel</option>
+          <option value="atletismo">Atletismo</option>
+          <option value="patinaje">Patinaje</option>
+          <option value="danza">Arte y Danza</option>
+        </select>
+      </div>
+      <div class="f">
+        <label for="f-estado">Pago</label>
+        <select id="f-estado">
+          <option value="">Todos</option>
+          <option value="verificado">Verificado</option>
+          <option value="pendiente">Pendiente de verificar</option>
+        </select>
+      </div>
+      <div class="f grow">
+        <label for="f-q">Buscar</label>
+        <input type="search" id="f-q" placeholder="Alumno/a, tutor, teléfono, email o referencia">
+      </div>
+      <button type="button" class="btn btn-primary btn-sm" id="btn-csv">Exportar CSV</button>
+      <span class="result-count" id="result-count"></span>
+    </div>
+
+    <div class="table-wrap">
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>Referencia</th>
+            <th>Alumno/a</th>
+            <th>Disciplina y grupo</th>
+            <th style="text-align:right">Importe</th>
+            <th>Contacto</th>
+            <th>Justificante</th>
+            <th>Pago</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <p style="font-size:.82rem; margin-top:12px;">El CSV recoge las filas que ves con los filtros activos y se abre directamente en columnas en Excel.</p>
+  </section>
+
+</main>
+
+<!-- Visor del justificante -->
+<div class="modal" id="viewer" hidden role="dialog" aria-modal="true" aria-label="Justificante de pago">
+  <div class="modal-box">
+    <div class="modal-head">
+      <strong id="viewer-title"></strong>
+      <a class="mini-btn" id="viewer-download" download>Descargar</a>
+      <button type="button" class="mini-btn" id="viewer-close">Cerrar</button>
+    </div>
+    <div class="modal-body" id="viewer-body"></div>
+  </div>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

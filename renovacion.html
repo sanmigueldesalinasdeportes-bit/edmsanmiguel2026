@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="rf.title">Renovación · Escuelas Deportivas Municipales 2026/2027</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="renewal-banner" id="renewal-banner" data-deadline="2027-01-15T23:59:59+01:00" role="region" aria-label="Aviso de renovación del segundo pago">
+  <div class="renewal-banner-inner">
+    <span class="rb-icon" aria-hidden="true">!</span>
+    <p class="rb-text ban-open" data-i18n="ban.msg"><strong>Renovación del 2º pago:</strong> confirma tu plaza <strong>hasta el 15 de enero de 2027</strong>. Si no se confirma, se entenderá que el alumno/a no va a asistir y la plaza quedará libre.</p>
+    <p class="rb-text ban-closed" hidden data-i18n="ban.closed_msg"><strong>El plazo de renovación ha finalizado.</strong> Las plazas no confirmadas han quedado libres. Para cualquier consulta, contacta con el Área de Deportes.</p>
+    <span class="rb-count ban-open" data-countdown></span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="brand-logos">
+      <img src="assets/logo-ayuntamiento.png" alt="Ayuntamiento de San Miguel de Salinas">
+      <div class="divider"></div>
+      <img src="assets/logo-deportes.png" alt="Concejalía de Deportes de San Miguel de Salinas">
+    </div>
+    <nav class="main-nav">
+      <a href="index.html#escuelas" data-i18n="nav.escuelas">Escuelas</a>
+      <a href="index.html#danza" data-i18n="nav.danza">Arte y Danza</a>
+      <a href="index.html#precios" data-i18n="nav.precios">Precios</a>
+      <a href="index.html#calendario" data-i18n="nav.calendario">Calendario</a>
+      <a href="index.html#contacto" data-i18n="nav.contacto">Contacto</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Seleccionar idioma / Select language">
+      <button type="button" class="lang-btn" data-lang="es">ES</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="form-hero">
+    <div class="wrap">
+      <a class="back-link" href="index.html" data-i18n="rf.back">← Volver a la web de las Escuelas Deportivas</a>
+      <p class="eyebrow" data-i18n="ren.eyebrow">Segundo pago · Renovación</p>
+      <h1 data-i18n="rf.h1">Renueva y confirma tu plaza</h1>
+      <p class="lede" data-i18n="rf.lede">Rellena una solicitud por cada alumno/a y disciplina. Los campos marcados con * son obligatorios.</p>
+    </div>
+  </section>
+
+  <section class="form-section">
+    <div class="wrap" style="max-width:900px;">
+
+      <div class="deadline-alert" id="deadline-alert" role="note">
+        <strong data-i18n="rf.alert.title">Importante · Fecha límite: 15 de enero de 2027</strong>
+        <p data-i18n="rf.alert.text">Debes realizar el pago y enviar este formulario con el justificante antes de esa fecha. Si no se confirma la plaza, se entenderá que el alumno/a no va a asistir y la plaza quedará libre.</p>
+      </div>
+
+      <div class="closed-notice" id="closed-notice" hidden>
+        <h2 data-i18n="rf.closed.title">El plazo de renovación ha finalizado</h2>
+        <p data-i18n="rf.closed.text">Las plazas no confirmadas han quedado libres. Para cualquier consulta, contacta con el Área de Deportes: 673 501 180 · deportes@sanmigueldesalinas.es.</p>
+      </div>
+
+      <!-- ============ FORMULARIO ============ -->
+      <div class="form-card" id="form-card">
+        <form id="renovacion-form" novalidate autocomplete="on">
+
+          <!-- Campo trampa para bots: las personas no lo ven -->
+          <p class="hp-field" aria-hidden="true"><label>No rellenar: <input type="text" name="website" tabindex="-1" autocomplete="off"></label></p>
+
+          <fieldset class="section">
+            <legend><span class="num">1</span><span data-i18n="rf.s1">Alumno/a y plaza</span></legend>
+            <div class="field-grid">
+              <div class="field">
+                <label for="alumno_nombre" data-i18n="rf.alumno_nombre">Nombre del alumno/a *</label>
+                <input type="text" id="alumno_nombre" name="alumno_nombre" maxlength="80" autocomplete="off">
+                <span class="error-text" data-err></span>
+              </div>
+              <div class="field">
+                <label for="alumno_apellidos" data-i18n="rf.alumno_apellidos">Apellidos del alumno/a *</label>
+                <input type="text" id="alumno_apellidos" name="alumno_apellidos" maxlength="120" autocomplete="off">
+                <span class="error-text" data-err></span>
+              </div>
+            </div>
+            <div class="field-grid">
+              <div class="field">
+                <label for="disciplina" data-i18n="rf.disciplina">Disciplina *</label>
+                <select id="disciplina" name="disciplina"></select>
+                <span class="error-text" data-err></span>
+              </div>
+              <div class="field">
+                <label for="grupo" data-i18n="rf.grupo">Grupo y horario *</label>
+                <select id="grupo" name="grupo" disabled></select>
+                <span class="error-text" data-err></span>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="section">
+            <legend><span class="num">2</span><span data-i18n="rf.s2">Pago del segundo plazo</span></legend>
+
+            <div class="field" id="field-tarifa">
+              <span class="label-like" data-i18n="rf.tarifa">Tarifa *</span>
+              <div class="radio-group stacked">
+                <label class="radio-option"><input type="radio" name="tarifa" value="general"> <span data-i18n="rf.tarifa.general">Tarifa general</span></label>
+                <label class="radio-option"><input type="radio" name="tarifa" value="bonificada"> <span data-i18n="rf.tarifa.bonificada">Tarifa bonificada (−15 %) · solo si ya la tenías en el primer pago</span></label>
+              </div>
+              <span class="error-text" data-err></span>
+            </div>
+
+            <div class="pay-summary" aria-live="polite">
+              <div class="ps-item">
+                <span class="ps-k" data-i18n="rf.importe.label">Importe a ingresar</span>
+                <strong class="ps-v" id="ps-importe" data-i18n="rf.importe.empty">Elige disciplina y tarifa</strong>
+              </div>
+              <div class="ps-item">
+                <span class="ps-k" data-i18n="rf.concepto.label">Concepto a indicar en el ingreso</span>
+                <span class="ps-v-row">
+                  <code class="ps-code" id="ps-concepto" data-value="" data-i18n="rf.concepto.empty">Elige una disciplina</code>
+                  <button type="button" class="copy-btn" id="copy-concepto" data-copy-from="ps-concepto" data-copy="x" data-i18n="ren.bank.copy" hidden>Copiar</button>
+                </span>
+              </div>
+            </div>
+
+            <div class="pay-card pay-card-flat">
+              <h3 data-i18n="ren.bank.h3">Dónde hacer el ingreso o transferencia</h3>
+              <div class="pay-holder">
+                <span class="k" data-i18n="ren.bank.holder.k">Titular de la cuenta</span>
+                <strong>AYUNTAMIENTO DE SAN MIGUEL DE SALINAS</strong>
+              </div>
+              <ul class="iban-list">
+                <li><span class="bank">Caixabank</span><code>ES65 2100 8231 4913 0015 3114</code><button type="button" class="copy-btn" data-copy="ES65 2100 8231 4913 0015 3114" data-i18n="ren.bank.copy">Copiar</button></li>
+                <li><span class="bank">Cajamar</span><code>ES66 3058 2589 5227 3200 0011</code><button type="button" class="copy-btn" data-copy="ES66 3058 2589 5227 3200 0011" data-i18n="ren.bank.copy">Copiar</button></li>
+                <li><span class="bank">Caja Rural Central</span><code>ES17 3005 0066 5325 5626 7728</code><button type="button" class="copy-btn" data-copy="ES17 3005 0066 5325 5626 7728" data-i18n="ren.bank.copy">Copiar</button></li>
+              </ul>
+            </div>
+
+            <div class="field" id="field-justificante">
+              <span class="label-like" data-i18n="rf.file.label">Justificante de pago *</span>
+              <label class="file-upload required-file" id="file-box" for="justificante">
+                <input type="file" id="justificante" name="justificante_input" accept=".pdf,.jpg,.jpeg,.png,application/pdf,image/jpeg,image/png">
+                <div class="fu-icon" aria-hidden="true">↑</div>
+                <div class="fu-label" data-i18n="rf.file.cta">Subir justificante del ingreso o transferencia</div>
+                <div class="fu-hint" data-i18n="rf.file.hint">PDF, JPG o PNG · máximo 4,5 MB · obligatorio</div>
+              </label>
+              <ul class="file-list" id="file-list"></ul>
+              <span class="error-text" data-err></span>
+            </div>
+          </fieldset>
+
+          <fieldset class="section">
+            <legend><span class="num">3</span><span data-i18n="rf.s3">Datos de contacto</span></legend>
+            <div class="field">
+              <label for="tutor_nombre" data-i18n="rf.tutor">Nombre y apellidos del padre, madre o tutor/a *</label>
+              <input type="text" id="tutor_nombre" name="tutor_nombre" maxlength="140" autocomplete="name">
+              <span class="error-text" data-err></span>
+            </div>
+            <div class="field-grid">
+              <div class="field">
+                <label for="telefono" data-i18n="rf.telefono">Teléfono móvil *</label>
+                <input type="tel" id="telefono" name="telefono" maxlength="25" inputmode="tel" autocomplete="tel">
+                <span class="error-text" data-err></span>
+              </div>
+              <div class="field">
+                <label for="email" data-i18n="rf.email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" maxlength="160" autocomplete="email">
+                <span class="error-text" data-err></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="observaciones" data-i18n="rf.obs">Observaciones (opcional)</label>
+              <textarea id="observaciones" name="observaciones" maxlength="500"></textarea>
+            </div>
+          </fieldset>
+
+          <fieldset class="section">
+            <legend><span class="num">4</span><span data-i18n="rf.s4">Confirmación</span></legend>
+
+            <div class="field" id="field-plazo">
+              <label class="checkbox-option checkbox-strong"><input type="checkbox" id="acepta_plazo" name="acepta_plazo"> <span data-i18n="rf.chk.plazo">Entiendo que debo pagar y enviar este formulario con el justificante antes del 15 de enero de 2027; en caso contrario, se entenderá que el alumno/a no va a asistir y su plaza quedará libre. *</span></label>
+              <span class="error-text" data-err></span>
+            </div>
+
+            <p class="privacy-text" data-i18n="rf.privacy"></p>
+            <div class="field" id="field-datos">
+              <label class="checkbox-option"><input type="checkbox" id="acepta_datos" name="acepta_datos"> <span data-i18n="rf.chk.datos">He leído la información básica sobre protección de datos. *</span></label>
+              <span class="error-text" data-err></span>
+            </div>
+          </fieldset>
+
+          <div class="form-status" id="form-status" role="alert" aria-live="assertive" hidden></div>
+
+          <div class="step-nav" style="justify-content:flex-end;">
+            <button type="submit" class="btn btn-primary btn-lg" id="btn-submit" data-i18n="rf.submit">Confirmar plaza y enviar</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- ============ ÉXITO ============ -->
+      <div class="success-card" id="success-card" hidden>
+        <div class="sc-check" aria-hidden="true">✓</div>
+        <h2 data-i18n="rf.ok.h2">¡Renovación recibida!</h2>
+        <p data-i18n="rf.ok.p">Hemos registrado tu renovación y el justificante de pago. Guarda esta referencia.</p>
+        <div class="sc-ref" id="sc-ref">REN-000000</div>
+        <dl class="sc-data">
+          <div><dt data-i18n="rf.ok.alumno">Alumno/a</dt><dd id="sc-alumno"></dd></div>
+          <div><dt data-i18n="rf.ok.disciplina">Disciplina</dt><dd id="sc-disciplina"></dd></div>
+          <div><dt data-i18n="rf.ok.importe">Importe</dt><dd id="sc-importe"></dd></div>
+          <div><dt data-i18n="rf.ok.fecha">Fecha</dt><dd id="sc-fecha"></dd></div>
+        </dl>
+        <p class="sc-note" data-i18n="rf.ok.note">Haz una captura de esta pantalla o guarda el resguardo. La Concejalía de Deportes comprobará el pago.</p>
+        <div class="sc-actions">
+          <button type="button" class="btn btn-primary" id="btn-print" data-i18n="rf.ok.print">Guardar o imprimir resguardo</button>
+          <button type="button" class="btn btn-ghost" id="btn-again" data-i18n="rf.ok.again">Renovar otro alumno/a</button>
+          <a class="btn btn-ghost" href="index.html" data-i18n="rf.ok.home">Volver a la web</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-logos">
+        <img src="assets/logo-ayuntamiento.png" alt="Ayuntamiento de San Miguel de Salinas">
+        <img src="assets/logo-deportes.png" alt="Concejalía de Deportes">
+      </div>
+      <p class="foot-tagline">Área de Deportes Municipal · 673 501 180 · deportes@sanmigueldesalinas.es</p>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="footer.linea1">Concejalía de Deportes · Ayuntamiento de San Miguel de Salinas</span>
+      <span data-i18n="footer.linea2">Escuelas Deportivas Municipales · Temporada 2026/2027</span>
+    </div>
+  </div>
+</footer>
+
+<script src="i18n.ren.js"></script>
+<script src="i18n.js"></script>
+<script src="site.js"></script>
+<script src="renovacion.js"></script>
+</body>
+</html>
